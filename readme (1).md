@@ -1,4 +1,4 @@
-# Praktikum 11: Autentikasi dan Manajemen Sesi PHP
+<img width="1366" height="768" alt="Screenshot (258)" src="https://github.com/user-attachments/assets/a196d5b8-5ccb-4bc5-9244-e97adac46f80" /># Praktikum 11: Autentikasi dan Manajemen Sesi PHP
 
 Integrasi fitur **Registrasi, Login, Logout, Manajemen Session, dan Pembatasan Hak Akses (Role)** pada base project Praktikum 10 (*PHP OOP dan Framework Modular*).
 
@@ -124,3 +124,10 @@ Password tidak dicantumkan demi keamanan; seluruh password tersimpan dalam bentu
 3. **Warning `Failed to open stream` pada `module/dashboard/index.php` dan `module/artikel/index.php`**
    - **Kendala:** Router sudah terdaftar di `index.php`, tetapi file modul dashboard belum dibuat dan folder `module/artikel/` dari Praktikum 10 belum disalin ke `Lab10Web/module/`.
    - **Solusi:** Membuat `module/dashboard/index.php` dan menyalin folder `module/artikel/` beserta file CRUD Praktikum 10 ke `Lab10Web/module/`.
+
+<img width="1366" height="768" alt="Screenshot (259)" src="https://github.com/user-attachments/assets/ac513222-4c90-4cda-8dc7-c2cb183a881b" /><img width="1366" height="768" alt="Screenshot (257)" src="https://github.com/user-attachments/assets/f2519563-8017-4b36-9e82-15cd02ec0c45" />
+<img width="1366" height="768" alt="Screenshot (256)" src="https://github.com/user-attachments/assets/e7cb46cc-e36d-40f8-abe9-09e966ad8c73" />
+<img width="1366" height="768" alt="Screenshot (255)" src="https://github.com/user-attachments/assets/a387d42b-f65a-4da3-b2bd-dfb88442e11a" />
+<img width="1366" height="768" alt="Screenshot (263)" src="https://github.com/user-attachments/assets/8a200365-2a79-4d49-a6c4-ec2ef5533ba5" />
+<img width="1366" height="768" alt="Screenshot (261)" src="https://github.com/user-attachments/assets/e2ccb516-d7b6-454a-aad0-5ce41bfdd4c2" />
+<img width="1366" height="768" alt="Screenshot (260)" src="https://github.com/user-attachments/assets/0f2fe960-15d7-4277-82af-681b9f209c20" />
